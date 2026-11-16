@@ -1,54 +1,50 @@
-🔐 React Login Page
+# 🔐 React Login Page
 
-This project is a simple login page built using React and JavaScript, focusing on user interface and basic form validation.
+A login page built with **React**, **TypeScript**, **Tailwind CSS** and **shadcn/ui**, focusing on the interface and on form validation.
 
-🚀 Features
-Input fields for email and password
-Form validation
-Error handling for invalid inputs
-Clean and responsive user interface
-🛠️ Technologies Used
-JavaScript
-React
-CSS
-📚 What I Learned
+## Features
 
-During this project, I was able to improve my skills in:
+- Email and password fields with validation (required fields, email format, minimum password length)
+- Error and success messages
+- Light and dark mode, with the choice saved in the browser (`localStorage`)
+- "Sign in with Google" and "Sign in with GitHub" buttons (visual only for now)
+- Responsive layout
 
-React hooks (useState)
-Component structure and organization
-Handling user input and validation
-Building functional and user-friendly interfaces
-▶️ Getting Started
+> There is no backend yet: the login is simulated. To see the success message, use **admin@email.com** / **1234**.
 
-To run this project locally:
+## Technologies
 
-# Clone the repository
+- React 19 + TypeScript
+- Vite
+- Tailwind CSS 4
+- shadcn/ui (Radix UI) and lucide-react icons
 
-git clone https://github.com/LBMedeiros/react-login-page.git
+## Getting started
 
-# Navigate into the project folder
-
-cd react-login-page
-
-# Install dependencies
-
+```bash
+git clone https://github.com/LBMedeiros/React-Login-Page.git
+cd React-Login-Page
 npm install
+npm run dev
+```
 
-# Run the project
+Then open **http://localhost:5173**.
 
-npm start
+## What I learned
 
-📌 Future Improvements
-Add authentication integration (API)
-Improve UI/UX design
-Add TypeScript support
-Implement better form validation
+- React hooks (`useState`, `useEffect`)
+- Typing components and events with TypeScript
+- Styling with Tailwind utility classes and reusable shadcn/ui components
+- Handling user input and validation
+- Persisting a preference (dark mode) in `localStorage`
 
-👨‍💻 Author
-Developed by Lucas Medeiros.
+## Future improvements
 
-💡 Notes
-This project is continuously evolving as I improve my programming skills and explore new features.
+- Connect to a real authentication API
+- Real Google and GitHub sign-in (OAuth)
+- Show/hide password and "forgot password" flow
+- Accessible labels for the inputs
 
-Feel free to fork this project and make improvements!
+## Author
+
+Developed by **Lucas Medeiros** · [GitHub](https://github.com/LBMedeiros)
