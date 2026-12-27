@@ -49,9 +49,6 @@ export default function Login() {
     } else {
       setErro("Incorrect email or password!");
     }
-
-    console.log("Email:", email);
-    console.log("Password:", senha);
   };
 
   const handleGoogleLogin = () => {
