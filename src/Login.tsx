@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { Moon, Sun } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 
@@ -49,9 +50,6 @@ export default function Login() {
     } else {
       setErro("Incorrect email or password!");
     }
-
-    console.log("Email:", email);
-    console.log("Password:", senha);
   };
 
   const handleGoogleLogin = () => {
@@ -63,6 +61,10 @@ export default function Login() {
     console.log("Login com GitHub");
     setSucesso("✓ GitHub login started!");
   };
+
+  const inputColors = darkMode
+    ? "w-full border-gray-600 text-white placeholder:text-gray-400"
+    : "w-full";
 
   return (
     <div
@@ -81,16 +83,9 @@ export default function Login() {
                 : "bg-gray-200 text-gray-800 hover:bg-gray-300"
             }`}
             title="Toggle dark mode"
+            aria-label="Toggle dark mode"
           >
-            {darkMode ? (
-              <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M12 18a6 6 0 100-12 6 6 0 000 12zM12 2v4m0 12v4M2 12h4m12 0h4M4.22 4.22l2.83 2.83m8.9 0l2.83-2.83M4.22 19.78l2.83-2.83m8.9 0l2.83 2.83" />
-              </svg>
-            ) : (
-              <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-              </svg>
-            )}
+            {darkMode ? <Sun className="w-6 h-6" /> : <Moon className="w-6 h-6" />}
           </button>
         </div>
 
@@ -144,9 +139,10 @@ export default function Login() {
               <Input
                 type="email"
                 placeholder="Email"
+                aria-label="Email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                className="w-full"
+                className={inputColors}
               />
             </div>
 
@@ -154,9 +150,10 @@ export default function Login() {
               <Input
                 type="password"
                 placeholder="Password"
+                aria-label="Password"
                 value={senha}
                 onChange={(e) => setSenha(e.target.value)}
-                className="w-full"
+                className={inputColors}
               />
             </div>
 

@@ -1,6 +1,15 @@
 # 🔐 React Login Page
 
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?logo=tailwindcss&logoColor=38BDF8)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+
 A login page built with **React**, **TypeScript**, **Tailwind CSS** and **shadcn/ui**, focusing on the interface and on form validation.
+
+| Light mode | Dark mode |
+| --- | --- |
+| ![Login page in light mode](docs/login-light.png) | ![Login page in dark mode after a successful login](docs/login-dark.png) |
 
 ## Features
 
@@ -43,7 +52,6 @@ Then open **http://localhost:5173**.
 - Connect to a real authentication API
 - Real Google and GitHub sign-in (OAuth)
 - Show/hide password and "forgot password" flow
-- Accessible labels for the inputs
 
 ## Author
 
